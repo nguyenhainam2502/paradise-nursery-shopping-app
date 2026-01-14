@@ -4,7 +4,7 @@ import '../App.css';
 
 function AboutUs() {
     return (
-        <div className="about-page">
+        <div className="about-us-container">
             {/* Navigation Bar */}
             <nav className="navbar">
                 <div className="navbar-container">

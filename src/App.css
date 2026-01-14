@@ -1,3 +1,11 @@
+/* Background Image Class - Required by Coursera */
+.background-image {
+    background-image: url('https://images.unsplash.com/photo-1466781783364-36c955e42a7f?q=80&w=2071');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
 /* Landing Page Background */
 .landing-page {
     min-height: 100vh;
@@ -491,7 +499,8 @@
 }
 
 /* About Us Page */
-.about-page {
+.about-page,
+.about-us-container {
     min-height: 100vh;
     background: linear-gradient(to bottom, #f8fafc, #e0f2fe);
     padding: var(--spacing-2xl) 0;

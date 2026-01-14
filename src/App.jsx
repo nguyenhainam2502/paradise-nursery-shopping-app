@@ -10,7 +10,7 @@ function LandingPage() {
     return (
         <div className="landing-page">
             <div className="landing-content">
-                <h1 className="landing-title">🌿 Paradise Nursery</h1>
+                <h1 className="landing-title">Welcome to Paradise Nursery</h1>
                 <p className="landing-subtitle">
                     Transform your space with beautiful houseplants.
                     Discover our curated collection of indoor plants, succulents, and air purifiers.
